@@ -1,0 +1,2 @@
+document.documentElement.classList.add('js');var h=document.querySelector('header');function s(){h.classList.toggle('on',scrollY>30||!document.querySelector('.hero'))}addEventListener('scroll',s,{passive:true});s();
+var f=document.querySelectorAll('.fade');if('IntersectionObserver'in window){var o=new IntersectionObserver(function(e){e.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');o.unobserve(x.target)}})},{rootMargin:'0px 0px -40px'});f.forEach(function(x){o.observe(x)})}else f.forEach(function(x){x.classList.add('in')})
